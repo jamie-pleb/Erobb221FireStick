@@ -1,18 +1,24 @@
 # Stream viewer for Fire TV
 
-Watch Braddy, sickel, tempo, RAVTagsta and jackowee on your Fire Stick, with Erobb221's Twitch chat on the right. No account needed.
+## Download it on your Fire Stick
 
-## Install
+Type this into the **Downloader** app:
+
+```
+github.com/jamie-pleb/Erobb221FireStick/raw/main/StreamViewer.apk
+```
+
+---
+
+Watch Braddy, sickel, tempo, RAVTagsta and jackowee, with Erobb221's Twitch chat on the right. No account needed.
+
+## First time?
 
 1. Install **Downloader** from the Amazon Appstore.
-2. On the Fire Stick, open **Settings > My Fire TV > Developer options > Install unknown apps** and turn on **Downloader**. If Developer options is missing, open **About** and press OK on the device name seven times.
-3. In Downloader, enter:
+2. Open **Settings > My Fire TV > Developer options > Install unknown apps** and turn on **Downloader**. If Developer options is missing, open **About** and press OK on the device name seven times.
+3. Open Downloader, type the address above, and choose **Install**.
 
-   `github.com/jamie-pleb/Erobb221FireStick/raw/main/StreamViewer.apk`
-
-4. Choose **Install**.
-
-To update, do steps 3 and 4 again.
+To update, do step 3 again.
 
 ## Using it
 
