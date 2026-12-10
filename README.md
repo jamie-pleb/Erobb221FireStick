@@ -2,11 +2,13 @@
 
 ## Download it on your Fire Stick
 
-Type this into the **Downloader** app:
+Open the **Downloader** app and type this number:
 
-```
-github.com/jamie-pleb/Erobb221FireStick/raw/main/StreamViewer.apk
-```
+# 9450739
+
+Then press **Go** and choose **Install**.
+
+<sub>If the number doesn't work, type `github.com/jamie-pleb/Erobb221FireStick/raw/main/StreamViewer.apk` instead.</sub>
 
 ---
 
@@ -16,7 +18,7 @@ Watch Braddy, sickel, tempo, RAVTagsta and jackowee, with Erobb221's Twitch chat
 
 1. Install **Downloader** from the Amazon Appstore.
 2. Open **Settings > My Fire TV > Developer options > Install unknown apps** and turn on **Downloader**. If Developer options is missing, open **About** and press OK on the device name seven times.
-3. Open Downloader, type the address above, and choose **Install**.
+3. Open Downloader, type **9450739**, press **Go** and choose **Install**.
 
 To update, do step 3 again.
 
